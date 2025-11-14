@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { Github, Menu, X } from "lucide-react";
+import { Github, Linkedin, Menu, X } from "lucide-react";
 import React from "react";
 import { cn } from "@/lib/utils";
 import { ShinyButton } from "./ui/shiny-button";
@@ -87,7 +87,17 @@ export const HeroHeader = () => {
                   ))}
                 </ul>
               </div>
+
               <div className="flex w-full flex-row items-center gap-2 space-y-3 sm:gap-3 sm:space-y-0 md:w-fit">
+                <Link
+                  href="https://www.linkedin.com/in/fadlandev"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <ShinyButton>
+                    <Linkedin />
+                  </ShinyButton>
+                </Link>
                 <Link
                   href="https://github.com/FadlanBM"
                   target="_blank"
@@ -95,7 +105,6 @@ export const HeroHeader = () => {
                 >
                   <ShinyButton>
                     <Github />
-                    <span>Github</span>
                   </ShinyButton>
                 </Link>
                 {/* <Button asChild size="sm">

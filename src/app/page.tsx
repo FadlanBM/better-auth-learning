@@ -179,7 +179,6 @@ export default function Home() {
       <LogoCloud />
       <Features />
       <Timeline data={data} />
-      <Pricing />
       <ContactSection />
       <FooterSection />
     </main>
